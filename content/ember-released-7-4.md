@@ -57,7 +57,7 @@ The policy allows the list to be recalculated at every minor release, but it had
 
 The full list, including mobile browsers, is on the [browser support page](https://emberjs.com/browser-support/).
 
-**What does this mean for you?** "Supported" covers two things in the policy: which browser features Ember itself is allowed to rely on, and which browsers we will work to fix bugs for. The PR only changes the list and the test configuration.O lder browsers may continue to work, but they are no longer explicitly supported.
+**What does this mean for you?** "Supported" covers two things in the policy: which browser features Ember itself is allowed to rely on, and which browsers we will work to fix bugs for. The PR only changes the list and the test configuration. Older browsers may continue to work, but they are no longer explicitly supported.
 
 This list describes `ember-source` itself. Which browsers your own application code is compiled for is still configured in your app.
 
@@ -84,7 +84,7 @@ Ember.js 7.4 introduces 6 notable bugfixes:
 - [#21771](https://github.com/emberjs/ember.js/pull/21771) LinkTo: do not read unknown properties from models
 - [#21778](https://github.com/emberjs/ember.js/pull/21778) Correct the destroyable hierarchy in base renderer
 
-The first three all target [`renderComponent`](/ember-released-6-8#toc_rendercomponent), which arrived in Ember 6.8 as a way to render a component into any DOM element. `@ember/test-helpers` v5.50 began rendering using `renderComponent` and so several bugs were found and fixed.
+The first three all target [`renderComponent`](/ember-released-6-8#toc_rendercomponent), which arrived in Ember 6.8 as a way to render a component into any DOM element. `@ember/test-helpers` v5.5.0 began rendering using `renderComponent` and so several bugs were found and fixed.
 
 The first fix is for `captureRenderTree`, the debug API that the Ember Inspector uses to build its component tree. It only looked at the application's main renderer, and `renderComponent` renders with a renderer of its own, so anything rendered that way was missing from the tree. Ember's own nightly test runs started failing the day after the test helpers release, which is how this one was caught.
 
