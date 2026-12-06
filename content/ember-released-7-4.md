@@ -2,39 +2,18 @@
 title: Ember 7.4 Released
 authors:
   - jared-galanis
-date: 2026-11-06T00:00:00.000Z
+date: 2026-12-06T00:00:00.000Z
 tags:
   - releases
   - '2026'
   - version-7-x
 ---
 
-<!--
-DRAFT NOTES (delete before publishing)
-
-Drafted 2026-11-06 from ember-source v7.4.0 (stable, 2026-10-26) and ember-cli v7.4.0-beta.1.
-ember-cli 7.4.0 stable was not published when this was written.
-
-Re-check when ember-cli 7.4.0 ships:
-- The whole "Ember CLI 7.4" section. Read the stable release notes and the
-  "Promote Beta and update all dependencies" PR for ember-cli and @ember/app-blueprint.
-- The WarpDrive pin in both blueprints (5.8.2 at beta.1).
-
-Ask a core team member:
-- Desktop Safari minimum. The changelog and emberjs.com/browser-support say 16.6.
-  lib/browsers.cjs at the v7.4.0 tag says 'Safari >= 18.5' and 'iOS >= 16.6'.
-  The table below follows the website.
-- Mobile Chrome and Firefox. The website says 109 and 121, the changelog and
-  lib/browsers.cjs say ChromeAndroid >= 151 and FirefoxAndroid >= 153.
-  The post links to the website for mobile and gives no numbers.
-- Whether to keep the paragraph about deprecations coming in 7.5.
--->
-
 <!-- alex ignore just -->
 
 The Ember project is excited to announce the release of Ember v7.4. This release of Ember.js is an LTS (Long Term Support) candidate. LTS candidates prioritize stability over the addition of new features, and have an extended support schedule.
 
-As you would hope from an LTS candidate, this is a quiet release. There are no new features. Instead we have updated the list of browsers that Ember supports for the first time since Ember 6.0, made rendering a little faster, and fixed four bugs, three of which make `renderComponent` (and the test helpers that are now built on top of it) more dependable 💪.
+As you would hope from an LTS candidate, this is a quiet release. There are no new features. Instead we have updated the list of browsers that Ember supports for the first time since Ember 6.0, made rendering a little faster, and fixed six bugs, three of which make `renderComponent` (and the test helpers that are now built on top of it) more dependable 💪
 
 If LTS releases are new to you: a release has to spend at least six weeks as the stable release before it can be promoted to LTS, and once it is promoted it receives bugfixes for 36 weeks and security updates for 54 weeks. You can read more on the [LTS page](https://emberjs.com/releases/lts/).
 
@@ -75,7 +54,7 @@ Improved in [emberjs/ember.js PR #21571](https://github.com/emberjs/ember.js/pul
 
 ### Bug Fixes
 
-Ember.js 7.4 introduces 6 notable bugfixes:
+Ember.js 7.4 introduces six notable bugfixes:
 
 - [#21623](https://github.com/emberjs/ember.js/pull/21623) Include `renderComponent` roots in `captureRenderTree`
 - [#21719](https://github.com/emberjs/ember.js/pull/21719) Release `renderComponent` roots (and renderers) when the result is destroyed
@@ -108,9 +87,9 @@ See [emberjs/ember.js PR #21536](https://github.com/emberjs/ember.js/pull/21536)
 
 ## Ember CLI 7.4
 
-Ember CLI 7.4 is a maintenance release: no new features, no deprecations, and no bugfixes. It includes routine version bumps that happen as part of the release train, which means that newly generated apps are on `ember-source` 7.4 and other blueprint dependencies have been updates. As with 7.3, newly generated apps still get WarpDrive 5.8.
+Ember CLI 7.4 is a maintenance release: no new features, no deprecations, and no bugfixes. It includes routine version bumps that happen as part of the release train, which means that newly generated apps are on `ember-source` 7.4 and other blueprint dependencies have been updated. As with 7.3, newly generated apps still get WarpDrive 5.8.
 
-Per our [Node Support Policy](https://github.com/ember-cli/ember-cli/blob/v7.4.0-ember-cli/docs/node-support.md) Ember CLI 7.4 has dropped support for Node 20, as it no longer a supported Node LTS. We have also added support for Node 26 as the active Node LTS. See [Node Support](https://emberjs.com/node-support/) for details of our Node version support schedule.
+Per our [Node Support Policy](https://github.com/ember-cli/ember-cli/blob/v7.4.0-ember-cli/docs/node-support.md) Ember CLI 7.4 has dropped support for Node 20, as it is no longer a supported Node LTS. We have also added support for Node 26 as the active Node LTS. See [Node Support](https://emberjs.com/node-support/) for details of our Node version support schedule.
 
 ## Thank You!
 
