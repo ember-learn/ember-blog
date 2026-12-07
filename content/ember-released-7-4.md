@@ -27,12 +27,37 @@ Ember's browser support policy was set out in [RFC #685](https://rfcs.emberjs.co
 
 The policy allows the list to be recalculated at every minor release, but it had not changed since Ember 6.0. In 7.4 we have run the numbers again:
 
-| Browser | Ember 6.0 to 7.3 | Ember 7.4 |
-| --- | --- | --- |
-| Google Chrome | 109 | 109 |
-| Mozilla Firefox | 115 | 121 |
-| Microsoft Edge | 128 | 149 |
-| Safari | 15.6 | 16.6 |
+<table>
+  <thead>
+    <tr>
+      <th>Browser</th>
+      <th>Ember 6.0 to 7.3</th>
+      <th>Ember 7.4</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Google Chrome</td>
+      <td>109</td>
+      <td>109</td>
+    </tr>
+    <tr>
+      <td>Mozilla Firefox</td>
+      <td>115</td>
+      <td>121</td>
+    </tr>
+    <tr>
+      <td>Microsoft Edge</td>
+      <td>128</td>
+      <td>149</td>
+    </tr>
+    <tr>
+      <td>Safari</td>
+      <td>15.6</td>
+      <td>16.6</td>
+    </tr>
+  </tbody>
+</table>
 
 The full list, including mobile browsers, is on the [browser support page](https://emberjs.com/browser-support/).
 
@@ -77,11 +102,28 @@ Several of these fixes were backported to 7.3 and even back to the current LTS, 
 
 `{{#each-in}}` accepts a `key` option in the same way that `{{#each}}` does, but because you are iterating over entries rather than items the special values mean something different. That had never been written down, and the [issue asking for it](https://github.com/emberjs/ember.js/issues/16719) was opened in 2018. The API docs for `{{#each-in}}` now describe it:
 
-| `key=` | Keys on |
-| --- | --- |
-| `@key` | the property name, or the key of a `Map` |
-| omitted, or `@identity` | the value of the entry, so a changed value replaces the DOM for that entry |
-| any other string | a path that is looked up on the value |
+<table>
+  <thead>
+    <tr>
+      <th><code>key=</code></th>
+      <th>Keys on</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>@key</code></td>
+      <td>the property name, or the key of a <code>Map</code></td>
+    </tr>
+    <tr>
+      <td>omitted, or <code>@identity</code></td>
+      <td>the value of the entry, so a changed value replaces the DOM for that entry</td>
+    </tr>
+    <tr>
+      <td>any other string</td>
+      <td>a path that is looked up on the value</td>
+    </tr>
+  </tbody>
+</table>
 
 See [emberjs/ember.js PR #21536](https://github.com/emberjs/ember.js/pull/21536) for the details.
 
